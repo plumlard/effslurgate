@@ -32,4 +32,4 @@
   id: ClothingNeckCowBellCollar
   price: 0
   equipment:
-    nec: ClothingNeckCowBellCollar
+    neck: ClothingNeckCowBellCollar
